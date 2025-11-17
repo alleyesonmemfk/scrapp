@@ -13,6 +13,7 @@ import puppeteer from 'puppeteer';
   
   try {
     // 1. Переходим на Google
+    
     console.log('Переход на Google...');
     await page.goto('https://www.google.com', { waitUntil: 'networkidle2' });
     
